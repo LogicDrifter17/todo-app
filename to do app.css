@@ -1,0 +1,56 @@
+*{
+  margin : 0; 
+  padding : 0;
+  box-sizing: border-box;
+
+}
+body{
+  display : flex;
+  justify-content: center;
+  align-items: center;
+  height : 100vh;
+ background: linear-gradient(to right, #e0c3fc, #8ec5fc);
+  
+}
+#container{
+  
+  width : auto;
+  height:auto;
+  padding: 15px;
+  border : 2px solid none ;
+  background-color:hsl(118, 25%, 75%);
+  border-radius : 20px;
+   box-shadow:5px 5px 5px 2px;
+}
+
+
+#task_box
+{
+  min-height: 100px;
+  width:  100%;
+  border: 2px solid rgb(234, 228, 228);
+  padding: 10px;
+  background-color: whitesmoke;
+  border-radius : 10px;
+}
+#website_name_div{
+ padding: 10px;
+ text-align: center;
+ margin-bottom : 10px;
+}
+#task_entry{
+  border-radius : 5px;
+  border : 2px solid whitesmoke;
+
+}
+#task_entry_div{
+  margin-bottom : 10px;
+}
+
+
+
+
+
+
+
+
